@@ -23,11 +23,14 @@ __Question : comment faire intervenir et comment intervient un exécuteur (Runne
   
 > __# Inscrire votre Runner sur Gitlab__  
 > Sur GitLab.com plusieurs exécuteurs sont déjà mis à disposition. Ils permettent de lancer plusieurs pipelines en parallèle pour avoir les retours plus rapidement. Ce sont des Shared Runners. S'il y a beaucoup d'activités sur un projet, les pipelines des autres projets seront alors en attente qu'ils soient à nouveau disponibles.  
-__# Sources :__ https://guillaumebriday.fr/installer-et-utiliser-les-gitlab-runners  
+__# Source :__ https://guillaumebriday.fr/installer-et-utiliser-les-gitlab-runners  
   
 > __# Installer GitLab Runner on GNU/Linux__  
 > 3 façons d'installer GitLab Runner : Docker, chargement d'un binaire en manuel, ou utiliser un dépôt pour rpm/debpackages. Je présente l'installation manuelle ci-dessous :  
-> 
+> __A faire ...__
+  
+> __# Utiliser Gitlab CI sans docker__  
+__# Source :__ https://gitlab.com/gitlab-org/gitlab-runner/blob/master/docs/executors/shell.md  
   
 __# Sources__  
 - https://docs.gitlab.com/ee/ci/quick_start/README.html  
